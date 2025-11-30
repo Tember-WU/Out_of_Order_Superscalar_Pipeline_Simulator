@@ -1,4 +1,4 @@
-# Out-of-Order Superscalar Processor Simulator (Project 3)
+# Out-of-Order Superscalar Processor Simulator
 
 ## Overview
 This project implements a cycle-accurate simulator of an **out-of-order superscalar processor**, following the specification provided in the Project 3 document.  
